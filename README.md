@@ -1,7 +1,7 @@
 
 # OpenCode MCP Tool
 
-> **Documentation available in `docs/`** – Examples, FAQ, troubleshooting, best practices
+> [Documentation index](docs/index.md) · [Installation](docs/installation.md) · [Troubleshooting](docs/resources/troubleshooting.md)
 
 This is a Model Context Protocol (MCP) server that allows AI assistants to interact with the [OpenCode CLI](https://github.com/fictiverse/opencode). It enables AI assistants to leverage multiple AI models through a unified interface, with features like plan mode for structured thinking and extensive model selection.
 
@@ -181,7 +181,7 @@ You can use these commands directly in Claude Code's interface (compatibility wi
 
 ## Contributing
 
-Contributions are welcome! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details on how to submit pull requests, report issues, and contribute to the project.
+Contributions are welcome. Open a [pull request](https://github.com/diegoami/opencode-mcp-tool/pulls) with the change and how you tested it.
 
 ## License
 
